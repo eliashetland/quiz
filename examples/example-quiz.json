@@ -1,0 +1,164 @@
+{
+  "format": "quiz-board",
+  "version": 1,
+  "title": "Example quiz",
+  "categories": [
+    "Geography",
+    "Animals",
+    "Science",
+    "Music",
+    "Food"
+  ],
+  "rows": [
+    {
+      "points": 250,
+      "questions": [
+        {
+          "question": "What is the capital of France?",
+          "answer": "Paris",
+          "image": ""
+        },
+        {
+          "question": "How many legs does a spider have?",
+          "answer": "Eight",
+          "image": ""
+        },
+        {
+          "question": "Which planet is known as the Red Planet?",
+          "answer": "Mars",
+          "image": ""
+        },
+        {
+          "question": "How many strings does a standard violin have?",
+          "answer": "Four",
+          "image": ""
+        },
+        {
+          "question": "What fruit is guacamole made from?",
+          "answer": "Avocado",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "points": 500,
+      "questions": [
+        {
+          "question": "Which is the largest ocean?",
+          "answer": "The Pacific",
+          "image": ""
+        },
+        {
+          "question": "What is the largest living animal?",
+          "answer": "The blue whale",
+          "image": ""
+        },
+        {
+          "question": "What gas do plants take in from the air for photosynthesis?",
+          "answer": "Carbon dioxide",
+          "image": ""
+        },
+        {
+          "question": "Which band released Abbey Road?",
+          "answer": "The Beatles",
+          "image": ""
+        },
+        {
+          "question": "Which country does Gouda cheese come from?",
+          "answer": "The Netherlands",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "points": 750,
+      "questions": [
+        {
+          "question": "What is the capital of Australia?",
+          "answer": "Canberra",
+          "image": ""
+        },
+        {
+          "question": "How many hearts does an octopus have?",
+          "answer": "Three",
+          "image": ""
+        },
+        {
+          "question": "What is the chemical symbol for potassium?",
+          "answer": "K",
+          "image": ""
+        },
+        {
+          "question": "Who composed The Four Seasons?",
+          "answer": "Antonio Vivaldi",
+          "image": ""
+        },
+        {
+          "question": "Which spice comes from the stigmas of a crocus?",
+          "answer": "Saffron",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "points": 1000,
+      "questions": [
+        {
+          "question": "Which country has the most natural lakes?",
+          "answer": "Canada",
+          "image": ""
+        },
+        {
+          "question": "What is a group of crows called?",
+          "answer": "A murder",
+          "image": ""
+        },
+        {
+          "question": "What is the hardest natural mineral?",
+          "answer": "Diamond",
+          "image": ""
+        },
+        {
+          "question": "In which key is a piece with no sharps or flats, if it is minor?",
+          "answer": "A minor",
+          "image": ""
+        },
+        {
+          "question": "What pulse is hummus made from?",
+          "answer": "Chickpeas",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "points": 1250,
+      "questions": [
+        {
+          "question": "What is the capital of Burkina Faso?",
+          "answer": "Ouagadougou",
+          "image": ""
+        },
+        {
+          "question": "Which mammals lay eggs?",
+          "answer": "Monotremes: the platypus and echidnas",
+          "image": ""
+        },
+        {
+          "question": "Which element has the atomic number 74?",
+          "answer": "Tungsten",
+          "image": ""
+        },
+        {
+          "question": "Which composer wrote the opera Peter Grimes?",
+          "answer": "Benjamin Britten",
+          "image": ""
+        },
+        {
+          "question": "Which plant family do both potatoes and tomatoes belong to?",
+          "answer": "The nightshades (Solanaceae)",
+          "image": ""
+        }
+      ]
+    }
+  ]
+}

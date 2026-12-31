@@ -1,0 +1,53 @@
+:root {
+  --ground: #0f3d3e;
+  --ground-deep: #0a2c2d;
+  --cream: #fff4d9;
+  --ink: #1d1a12;
+  --line: rgb(255 244 217 / 0.28);
+  --muted: rgb(255 244 217 / 0.74);
+  color-scheme: dark;
+  font-family: 'Archivo Variable', system-ui, sans-serif;
+  color: var(--cream);
+  background: var(--ground);
+}
+
+* { box-sizing: border-box; margin: 0; }
+html, body, #app { height: 100%; overflow: hidden; }
+button, input, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--cream); outline-offset: 2px; }
+
+/* Difficulty: each row burns hotter, and its question fills the screen in the same colour. */
+.level-0 { --level: #f7e3a1; --on-level: var(--ink); }
+.level-1 { --level: #f6c453; --on-level: var(--ink); }
+.level-2 { --level: #f2994a; --on-level: var(--ink); }
+.level-3 { --level: #e8663f; --on-level: var(--ink); }
+.level-4 { --level: #a4243b; --on-level: var(--cream); }
+
+.button {
+  padding: 0.55rem 0.95rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: transparent;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.button:hover { background: rgb(255 244 217 / 0.12); }
+.button.primary { background: var(--cream); border-color: var(--cream); color: var(--ground-deep); }
+.button.primary:hover { background: #fff; }
+.button:disabled { opacity: 0.4; cursor: default; }
+
+dialog {
+  margin: auto;
+  border: 0;
+  border-radius: 14px;
+  padding: 1.5rem;
+  color: var(--cream);
+  background: var(--ground-deep);
+}
+dialog::backdrop { background: rgb(4 20 20 / 0.72); }
+
+::view-transition-group(tile) { animation-duration: 0.32s; animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1); z-index: 1; }
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}
